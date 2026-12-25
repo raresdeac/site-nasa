@@ -1,11 +1,27 @@
-#dropdown menu #select{
+#select{
+    background-color: #b1b1b1;
+    height : 25px;
+    width: 75px;
+    border-radius: 3px;
+    align-content: center;
     display: flex;
     flex-direction: column;
-    align-items: center;
     justify-content: center;
-    width: 200px;
-    height: 300px;
+}
+
+#select h2{
+    text-align: center;
+    font-size: 12px;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 100;
+}
+.option{
+    display: none;
+}
+
+option:hover{
+    display: block;
     background-color: #b1b1b1;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+    color: white;
 }
